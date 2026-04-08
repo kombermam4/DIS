@@ -1,4 +1,4 @@
-job_test:
+job_testtttttttt:
   stage: build
   script: 
     - echo hello i am release2 job
